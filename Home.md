@@ -1,3 +1,3 @@
-## Content
+Cold Storage Wiki
 
-* [Upcoming features](https://github.com/crypticminds/ColdStorage/wiki/Upcoming-features)
+# Under construction 😞 

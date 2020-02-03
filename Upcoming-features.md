@@ -10,10 +10,11 @@ Easy caching into image views, text views or other fields using annotation.
 
 ### @LoadImage annotation to cache images into ImageViews
 
-* Bind image views to variables and load images from URL into the imageView.
-* Support for placeholder image until an image is downloaded.
-* Support for an animation of the placeholder image. The default animation is 360 deg spin to mimick a loading spinner.
+* ~~Bind image views to variables and load images from URL into the imageView.~~ **Completed** (2/2/2020)
+* ~~Support for placeholder image until an image is downloaded.~~ **Completed** (2/2/2020)
+* ~~Support for an animation of the placeholder image. The default animation is 360 deg spin to mimick a loading spinner.~~ **Completed** (2/2/2020)
 * Support for custom animation.
+* Support for resizing images.
 
 
 

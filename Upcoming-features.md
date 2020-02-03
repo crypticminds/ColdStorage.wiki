@@ -8,7 +8,7 @@ Using @Freeze annotation all methods in a class can be wrapped with caching logi
 
 Easy caching into image views, text views or other fields using annotation.
 
-### @LoadImage annotation to cache load images into ImageViews
+### @LoadImage annotation to cache images into ImageViews
 
 * Bind image views to variables and load images from URL into the imageView.
 * Support for placeholder image until an image is downloaded.

@@ -1,4 +1,4 @@
-**@CacheKey** annotation is used along with @Freeze or @Refrigerate to define which method parameter will form the key for the cache.
+**@CacheKey** annotation is used along with @Freeze or @Refrigerate to define which method parameter or parameters will form the key while keeping the output of the method in the cache.
 
 # Usage
 
@@ -13,11 +13,11 @@ fun someMethodToDownloadText(@CacheKey val argument1 : String,
 
 ```kotlin
 @Freeze
-Class cacheClass {
+Class CacheClass {
 
   fun someMethodToDownloadText(@CacheKey val argument1 : String,
                               @CacheKey val argument2 : String,
-                             val argument3 : String) : String{
+                             val argument3 : String) : String {
 // method logic
   }
 }

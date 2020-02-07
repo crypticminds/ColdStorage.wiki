@@ -9,14 +9,13 @@ In upcoming releases, there will be option to provide custom animations such as 
 
 # Usage
 * Annotate the image view with @LoadImage. The variable needs to be public so that ColdStorae can access it and initialize it.
-```kotlin
-@LoadImage(
+   ```kotlin
+  @LoadImage(
         R.id.image_1,
         "https://images.unsplash.com/photo-1549740425-5e9ed4d8cd34?ixlib=rb-1.2.1&w=1000&q=80",
         placeHolder = R.drawable.loading, enableLoadingAnimation = true
     )
     lateinit var imageWithAnimation: ImageView
-```
 
 * Bind the class that contains the ImageView to the Cache. The cache binding is currently supported for Activity, Fragment and other Views (For example if you have created a custom view that contains ImageViews).
 

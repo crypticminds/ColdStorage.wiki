@@ -19,6 +19,11 @@ Easy caching into image views, text views or other fields using annotation.
 
 ### @LoadText annotation to cache data from a network call and load it into a TextView.
 
+### Improvements
+* Storing and loading images to and from disk.
+* Different cache replacement strategies such as Least Recently Used, Least Frequently Used, etc.
+* Persisting required data to disk when the app is shut down.
+
 
 
 

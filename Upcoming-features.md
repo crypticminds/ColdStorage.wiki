@@ -13,7 +13,7 @@ Easy caching into image views, text views or other fields using annotation.
 * ~~Bind image views to variables and load images from URL into the imageView.~~ **Completed** (2/2/2020)
 * ~~Support for placeholder image until an image is downloaded.~~ **Completed** (2/2/2020)
 * ~~Support for an animation of the placeholder image. The default animation is 360 deg spin to mimick a loading spinner.~~ **Completed** (2/2/2020)
-* ~~Persisting images into disk~~ (15/2/2020)
+* ~~Persisting images into disk~~ **Completed**(15/2/2020)
 * Support for custom animation.
 * Support for resizing images.
 * Support for multiple images such that image view can be used to load a slideshow.
@@ -23,7 +23,7 @@ Easy caching into image views, text views or other fields using annotation.
 ## Improvements
 * Storing and loading images to and from disk.
 * Different cache replacement strategies such as Least Recently Used, Least Frequently Used, etc.
-* Persisting required data to disk when the app is shut down.
+* ~~Persisting required data to disk when the app is shut down.~~**Completed** (15/2/2020)
 
 
 

@@ -20,6 +20,9 @@ Easy caching into image views, text views or other fields using annotation.
 
 ## @LoadText annotation to cache data from a network call and load it into a TextView.
 
+## @Parent annotation to load data into children of a view
+* This is to handle the use case where we might want to load an image into a child of a view or some layout that we have added to our main layout using <include> tag
+
 ## Improvements
 * ~~Storing and loading images to and from disk.~~**Completed** (15/2/2020)
 * Different cache replacement strategies such as Least Recently Used, Least Frequently Used, etc.
